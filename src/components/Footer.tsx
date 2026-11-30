@@ -60,7 +60,7 @@ const Footer = () => {
                 className="relative group bg-slate-900/10 hover:bg-slate-800/50 text-slate-300 hover:text-pink-300 transition-all duration-300"
               >
                 <a
-                  href="https://www.linkedin.com/in/shardendumishra22/"
+                  href="https://www.linkedin.com/in/mishrashardendu22/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3"
